@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (OpenOCD)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/firmware.elf",
+      "configFiles": ["interface/stlink.cfg", "target/gd32f1x0.cfg"],
+      "runToMain": true,
+      "svdFile": ""
+    }
+  ]
+}
